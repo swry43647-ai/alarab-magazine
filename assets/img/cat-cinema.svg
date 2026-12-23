@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img">
+<defs>
+<linearGradient id="skyU" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#071426"/><stop offset=".55" stop-color="#122c49"/><stop offset="1" stop-color="#33526f"/></linearGradient>
+<linearGradient id="goldU" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e3c47c"/><stop offset="1" stop-color="#c9a24b"/></linearGradient>
+<radialGradient id="glowU"><stop offset="0" stop-color="#ffe9b0" stop-opacity=".95"/><stop offset=".4" stop-color="#f2cd7e" stop-opacity=".45"/><stop offset="1" stop-color="#f2cd7e" stop-opacity="0"/></radialGradient>
+<pattern id="geoU" width="96" height="96" patternUnits="userSpaceOnUse"><path d="M48 6 L60 36 L90 48 L60 60 L48 90 L36 60 L6 48 L36 36Z" fill="none" stroke="#f4ecd9" stroke-opacity=".10" stroke-width="1.5"/><circle cx="48" cy="48" r="7" fill="none" stroke="#c9a24b" stroke-opacity=".14"/></pattern>
+</defs>
+<rect width="1600" height="900" fill="url(#skyU)"/>
+<rect width="1600" height="900" fill="url(#geoU)"/>
+
+<rect width="1600" height="900" fill="#071426" opacity=".55"/>
+<path d="M300 430 L1180 210 L1180 620Z" fill="#f4ecd9" opacity=".16"/>
+<rect x="1120" y="180" width="360" height="470" rx="10" fill="#f4ecd9"/><rect x="1150" y="210" width="300" height="410" fill="#16365f"/>
+<circle cx="1300" cy="350" r="82" fill="url(#goldU)"/><path d="M1150 620 L1240 470 L1330 560 L1390 490 L1450 560 L1450 620Z" fill="#0e2340"/>
+<g fill="#0e2340"><rect x="180" y="390" width="210" height="150" rx="18"/><circle cx="245" cy="350" r="62"/><circle cx="355" cy="350" r="62"/><path d="M390 430 L500 475 L500 520 L390 500Z"/><path d="M250 540 L190 740 L235 740 L285 570 L340 740 L385 740 L320 540Z"/></g>
+<circle cx="245" cy="350" r="38" fill="none" stroke="#c9a24b" stroke-width="8"/><circle cx="355" cy="350" r="38" fill="none" stroke="#c9a24b" stroke-width="8"/>
+<circle cx="285" cy="465" r="30" fill="#e3c47c"/>
+<g><path d="M80 900 L98 760 Q150 725 202 760 L220 900Z" fill="#0a1c33"/><path d="M290 900 L308 760 Q360 725 412 760 L430 900Z" fill="#0a1c33"/><path d="M500 900 L518 760 Q570 725 622 760 L640 900Z" fill="#0a1c33"/><path d="M710 900 L728 760 Q780 725 832 760 L850 900Z" fill="#0a1c33"/><path d="M920 900 L938 760 Q990 725 1042 760 L1060 900Z" fill="#0a1c33"/><path d="M1130 900 L1148 760 Q1200 725 1252 760 L1270 900Z" fill="#0a1c33"/><path d="M1340 900 L1358 760 Q1410 725 1462 760 L1480 900Z" fill="#0a1c33"/></g>
+<g opacity=".9"><rect x="120" y="120" width="1360" height="58" fill="#0e2340"/><rect x="120" y="690" width="1360" height="10" fill="#c9a24b" opacity=".0"/>
+<rect x="150" y="132" width="58" height="34" rx="5" fill="#f4ecd9" opacity=".88"/><rect x="242" y="132" width="58" height="34" rx="5" fill="#f4ecd9" opacity=".88"/><rect x="334" y="132" width="58" height="34" rx="5" fill="#f4ecd9" opacity=".88"/><rect x="426" y="132" width="58" height="34" rx="5" fill="#f4ecd9" opacity=".88"/><rect x="518" y="132" width="58" height="34" rx="5" fill="#f4ecd9" opacity=".88"/><rect x="610" y="132" width="58" height="34" rx="5" fill="#f4ecd9" opacity=".88"/><rect x="702" y="132" width="58" height="34" rx="5" fill="#f4ecd9" opacity=".88"/><rect x="794" y="132" width="58" height="34" rx="5" fill="#f4ecd9" opacity=".88"/><rect x="886" y="132" width="58" height="34" rx="5" fill="#f4ecd9" opacity=".88"/><rect x="978" y="132" width="58" height="34" rx="5" fill="#f4ecd9" opacity=".88"/><rect x="1070" y="132" width="58" height="34" rx="5" fill="#f4ecd9" opacity=".88"/><rect x="1162" y="132" width="58" height="34" rx="5" fill="#f4ecd9" opacity=".88"/><rect x="1254" y="132" width="58" height="34" rx="5" fill="#f4ecd9" opacity=".88"/><rect x="1346" y="132" width="58" height="34" rx="5" fill="#f4ecd9" opacity=".88"/><rect x="1438" y="132" width="58" height="34" rx="5" fill="#f4ecd9" opacity=".88"/></g>
+
+<rect x="34" y="34" width="1532" height="832" fill="none" stroke="#c9a24b" stroke-opacity=".55" stroke-width="2"/>
+<rect x="48" y="48" width="1504" height="804" fill="none" stroke="#f4ecd9" stroke-opacity=".25"/>
+</svg>

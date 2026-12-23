@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://swry43647-ai.github.io/alarab-magazine/sitemap.xml

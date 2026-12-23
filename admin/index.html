@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>لوحة تحرير مجلة العرب</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Noto+Kufi+Arabic:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/admin.css">
+</head><body>
+<header class="admin-top"><a class="brand" href="../index.html">
+<svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true"><path d="M10 58 V30 a22 22 0 0 1 44 0 V58" fill="none" stroke="currentColor" stroke-width="4"/><path d="M20 58 V34 a12 12 0 0 1 24 0 V58" fill="none" stroke="#b08d4f" stroke-width="3.5"/><circle cx="32" cy="26" r="4.5" fill="#b08d4f"/><path d="M6 58 H58" stroke="currentColor" stroke-width="4"/></svg>
+<span class="brand-text"><strong>مجلة العرب</strong><small>لوحة التحرير</small></span></a>
+<span class="spacer"></span><a href="../index.html">عرض الموقع</a></header>
+
+<div class="wrap admin-wrap">
+<p class="admin-note"><strong>كيف تعمل هذه اللوحة؟</strong> الموقع ثابت على GitHub Pages، فهذه اللوحة تدير المحتوى في متصفحك أنت (localStorage): تضيف وتحرّر وتحذف وتحفظ مسودات وتراجع تعليقاتك المحلية. لا تصل التعديلات إلى الزوار تلقائياً؛ عند الجاهزية صدّري JSON وأرسليه لي أو حدّثي ملفات المستودع لنشرها فعلياً.</p>
+
+<section class="admin-card"><h2>إحصاءات محلية</h2><div class="stats" id="stats"></div></section>
+
+<section class="admin-card"><h2>المقالات</h2>
+<div class="admin-tools"><input type="search" id="filter" placeholder="تصفية بالعنوان…">
+<button class="btn gold" id="new-article">مقال جديد</button>
+<button class="btn" id="export">تصدير JSON</button>
+<label class="btn file-btn">استيراد JSON<input type="file" id="import" accept=".json" hidden></label>
+<button class="btn danger" id="reset">استعادة محتوى الموقع</button></div>
+<table class="admin-table"><thead><tr><th>العنوان</th><th>القسم</th><th>الكاتب</th><th>الحالة</th><th>إجراءات</th></tr></thead>
+<tbody id="articles-body"></tbody></table></section>
+
+<section class="admin-card" id="editor-card" hidden><h2 id="editor-title">تحرير مقال</h2>
+<form id="editor" class="admin-form">
+<input type="hidden" name="idx">
+<label>العنوان<input name="title" required></label>
+<label>العنوان الفرعي<input name="subtitle"></label>
+<label>المقتطف<textarea name="excerpt" rows="2"></textarea></label>
+<div class="form-row"><label>القسم<select name="category" id="cat-select"></select></label>
+<label>الكاتب<input name="author" required></label>
+<label>الحالة<select name="status"><option value="published">منشور</option><option value="draft">مسودة</option><option value="hidden">مخفي</option><option value="scheduled">مجدول</option></select></label>
+<label>تاريخ النشر<input name="date" type="datetime-local"></label></div>
+<label>رابط الصورة (داخل الموقع أو خارجي)<input name="image" placeholder="assets/img/hero.svg"></label>
+<label>أو ارفعي صورة من الجهاز (تُحفظ في المتصفح)<input type="file" id="image-file" accept="image/*"></label>
+<img id="image-preview" alt="" hidden>
+<label>الوسوم (بفواصل)<input name="tags"></label>
+<label>نص المقال (فقرة في كل سطر، والعنوان الفرعي يبدأ بـ ##)<textarea name="body" rows="14" required></textarea></label>
+<label>المصادر (سطر لكل مصدر)<textarea name="sources" rows="2"></textarea></label>
+<label class="check"><input type="checkbox" name="featured"> مقال مميز / رئيسي</label>
+<div class="admin-tools"><button class="btn gold" type="submit">حفظ المقال</button>
+<button class="btn" type="button" id="cancel-edit">إلغاء</button></div>
+<p class="flash ok" id="editor-msg" hidden>حُفظ في متصفحك. صدّري JSON عند جاهزية النشر.</p>
+</form></section>
+
+<section class="admin-card"><h2>الأخبار العاجلة</h2>
+<form id="breaking-form" class="admin-form"><label>نص عاجل جديد<input name="text" required maxlength="160"></label>
+<button class="btn gold">إضافة</button></form>
+<ul id="breaking-list" class="admin-list"></ul></section>
+
+<section class="admin-card"><h2>المساحات الإعلانية وAdSense</h2>
+<form id="ads-form" class="admin-form">
+<label>معرّف Google AdSense (ca-pub-…)<input name="adsense" placeholder="ca-pub-0000000000000000"></label>
+<label>إعلان أعلى الصفحة (HTML)<textarea name="ad_top" rows="2"></textarea></label>
+<label>إعلان بين الأقسام (HTML)<textarea name="ad_mid" rows="2"></textarea></label>
+<label>إعلان داخل المقال (HTML)<textarea name="ad_article" rows="2"></textarea></label>
+<label>إعلان الشريط الجانبي (HTML)<textarea name="ad_side" rows="2"></textarea></label>
+<button class="btn gold">حفظ الإعلانات محلياً</button>
+<p class="hint">تُحفظ في متصفحك وتدخل في ملف التصدير؛ تفعيلها للزوار يكون عند تحديث ملفات المستودع.</p></form></section>
+
+<section class="admin-card"><h2>مراجعة التعليقات المحلية</h2>
+<div id="comments-admin"></div></section>
+
+<section class="admin-card"><h2>مشتركو النشرة (هذا المتصفح)</h2>
+<div id="newsletter-admin"></div></section>
+</div>
+<script src="../assets/js/admin.js"></script>
+</body></html>
